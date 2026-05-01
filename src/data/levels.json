@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "defaults": {
+    "toleranceDegrees": 20,
+    "holdMs": 550,
+    "roundStep": 1
+  },
+  "levels": [
+    {
+      "id": "tut_pitch_intro",
+      "phase": "tutorial",
+      "title": "Pitch",
+      "subtitle": "Tip forward and back",
+      "coachMark": "Hold the phone however you like — we’ll zero from here. Tilt the top edge toward you or away (pitch) until you’ve moved about the target delta from this starting pose.",
+      "targets": [
+        {
+          "axis": "pitch",
+          "degrees": 35
+        }
+      ]
+    },
+    {
+      "id": "tut_pitch_reverse",
+      "phase": "tutorial",
+      "title": "Pitch the other way",
+      "subtitle": "Opposite tilt",
+      "coachMark": "Each new step re-zeros from how you’re holding the phone now. Tilt the opposite way until the delta matches.",
+      "targets": [
+        {
+          "axis": "pitch",
+          "degrees": -35
+        }
+      ]
+    },
+    {
+      "id": "tut_roll_intro",
+      "phase": "tutorial",
+      "title": "Roll",
+      "subtitle": "Lean left and right",
+      "coachMark": "Rock the phone left/right like a steering wheel — roll is relative to how you started this step.",
+      "targets": [
+        {
+          "axis": "roll",
+          "degrees": -40
+        }
+      ]
+    },
+    {
+      "id": "tut_yaw_intro",
+      "phase": "tutorial",
+      "title": "Yaw",
+      "subtitle": "Spin flat on a table (or turn your body)",
+      "coachMark": "Yaw is also relative to this step’s start — spin in your hand until you’ve turned about the target amount from here (not compass north).",
+      "targets": [
+        {
+          "axis": "yaw",
+          "degrees": 120
+        }
+      ]
+    },
+    {
+      "id": "ch_single_pitch",
+      "phase": "challenge",
+      "title": "Single: pitch",
+      "subtitle": "Tighter window",
+      "targets": [
+        {
+          "axis": "pitch",
+          "degrees": 15
+        }
+      ]
+    },
+    {
+      "id": "ch_dual_roll_pitch",
+      "phase": "challenge",
+      "title": "Double: roll + pitch",
+      "subtitle": "Two axes at once",
+      "coachMark": "You’ll need both tilt and lean — adjust slowly.",
+      "targets": [
+        {
+          "axis": "roll",
+          "degrees": 25
+        },
+        {
+          "axis": "pitch",
+          "degrees": -20
+        }
+      ]
+    },
+    {
+      "id": "ch_dual_yaw_pitch",
+      "phase": "challenge",
+      "title": "Double: yaw + pitch",
+      "subtitle": "Spin and nod",
+      "targets": [
+        {
+          "axis": "yaw",
+          "degrees": 200
+        },
+        {
+          "axis": "pitch",
+          "degrees": 10
+        }
+      ]
+    },
+    {
+      "id": "ch_triple",
+      "phase": "challenge",
+      "title": "Triple threat",
+      "subtitle": "Roll, pitch, and yaw",
+      "targets": [
+        {
+          "axis": "roll",
+          "degrees": -15
+        },
+        {
+          "axis": "pitch",
+          "degrees": -25
+        },
+        {
+          "axis": "yaw",
+          "degrees": 320
+        }
+      ]
+    }
+  ]
+}
